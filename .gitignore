@@ -1,0 +1,12 @@
+# 忽略：本地凭据、缓存、临时文件
+
+.secrets/
+**/.secrets/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.log
+*.tmp
+*.swp
+~$*

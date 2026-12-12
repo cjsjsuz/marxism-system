@@ -1,0 +1,100 @@
+[
+  {
+    "version": "current",
+    "scenario": "healthy",
+    "exit_code": 0,
+    "expected_failure": false,
+    "expectation_met": true
+  },
+  {
+    "version": "current",
+    "scenario": "catalog_invalid_utf8",
+    "exit_code": 1,
+    "expected_failure": true,
+    "expectation_met": true
+  },
+  {
+    "version": "current",
+    "scenario": "original_invalid_utf8",
+    "exit_code": 1,
+    "expected_failure": true,
+    "expectation_met": true
+  },
+  {
+    "version": "current",
+    "scenario": "missing_inventory_directory",
+    "exit_code": 1,
+    "expected_failure": true,
+    "expectation_met": true
+  },
+  {
+    "version": "current",
+    "scenario": "empty_run_table",
+    "exit_code": 1,
+    "expected_failure": true,
+    "expectation_met": true
+  },
+  {
+    "version": "current",
+    "scenario": "missing_run_link",
+    "exit_code": 1,
+    "expected_failure": true,
+    "expectation_met": true
+  },
+  {
+    "version": "current",
+    "scenario": "newer_snapshot_changed",
+    "exit_code": 1,
+    "expected_failure": true,
+    "expectation_met": true
+  },
+  {
+    "version": "before",
+    "scenario": "healthy",
+    "exit_code": 0,
+    "expected_failure": false,
+    "expectation_met": true
+  },
+  {
+    "version": "before",
+    "scenario": "catalog_invalid_utf8",
+    "exit_code": 0,
+    "expected_failure": true,
+    "expectation_met": false
+  },
+  {
+    "version": "before",
+    "scenario": "original_invalid_utf8",
+    "exit_code": 0,
+    "expected_failure": true,
+    "expectation_met": false
+  },
+  {
+    "version": "before",
+    "scenario": "missing_inventory_directory",
+    "exit_code": 0,
+    "expected_failure": true,
+    "expectation_met": false
+  },
+  {
+    "version": "before",
+    "scenario": "empty_run_table",
+    "exit_code": 0,
+    "expected_failure": true,
+    "expectation_met": false
+  },
+  {
+    "version": "before",
+    "scenario": "missing_run_link",
+    "exit_code": 0,
+    "expected_failure": true,
+    "expectation_met": false
+  },
+  {
+    "version": "before",
+    "scenario": "newer_snapshot_changed",
+    "exit_code": 0,
+    "expected_failure": true,
+    "expectation_met": false
+  }
+]

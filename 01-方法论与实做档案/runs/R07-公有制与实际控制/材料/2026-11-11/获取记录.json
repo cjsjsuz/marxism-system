@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-11-11T11:51:13.396664+00:00",
+  "thesis_url": "https://stacks.stanford.edu/file/yp858mw2745/Hirata%2C%20Dissertation%20Submission%202-augmented.pdf",
+  "urllib_error": "RemoteDisconnected: Remote end closed connection without response",
+  "fetch_url_error": "TimeoutException after 5 seconds",
+  "curl_exit": 28,
+  "curl_status": "000  0",
+  "curl_error": "curl: (28) Operation timed out after 30003 milliseconds with 0 bytes received\n",
+  "conclusion": "本次未取得学位论文正文；不由一次网络失败推断论文不可公开访问；另已取得2020论文综述全文。"
+}

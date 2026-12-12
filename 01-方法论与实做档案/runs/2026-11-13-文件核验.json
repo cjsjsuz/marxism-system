@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-13",
+  "protected_files": 166,
+  "protected_changed": [],
+  "changelog_preserved_as_prefix": true,
+  "checked_local_links": 63,
+  "missing_links": [],
+  "method_before_han": 3381,
+  "method_after_han": 1226,
+  "method_reduction_percent": 63.7,
+  "check_sh_exit_code": 1,
+  "check_sh_failures": [
+    "方法论镜像与权威源不一致",
+    "文风镜像有2件缺失或不一致"
+  ],
+  "verification_scope": "文件与局部问题回放；不构成方法效果独立验证"
+}

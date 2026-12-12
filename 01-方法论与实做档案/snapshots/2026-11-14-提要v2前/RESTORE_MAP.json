@@ -1,0 +1,11 @@
+{
+  "note": "2026-11-14 提要v2改前快照；按 mapping 逐件恢复原位置",
+  "mapping": {
+    "00-导读.md": "00-导读.md",
+    "METHOD.md": "01-方法论与实做档案/METHOD.md",
+    "README.md": "01-方法论与实做档案/README.md",
+    "记忆钩子.md": "01-方法论与实做档案/记忆钩子.md",
+    "CHANGELOG.md": "01-方法论与实做档案/CHANGELOG.md",
+    "05-计划.md": "05-计划.md"
+  }
+}

@@ -1,0 +1,1362 @@
+[
+  {
+    "text": "跳转到内容",
+    "href": "#bodyContent",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#bodyContent"
+  },
+  {
+    "text": "首页",
+    "href": "/wiki/Wikipedia:%E9%A6%96%E9%A1%B5",
+    "url": "https://zh.wikipedia.org/wiki/Wikipedia:%E9%A6%96%E9%A1%B5"
+  },
+  {
+    "text": "分类索引",
+    "href": "/wiki/Wikipedia:%E5%88%86%E7%B1%BB%E7%B4%A2%E5%BC%95",
+    "url": "https://zh.wikipedia.org/wiki/Wikipedia:%E5%88%86%E7%B1%BB%E7%B4%A2%E5%BC%95"
+  },
+  {
+    "text": "特色内容",
+    "href": "/wiki/Portal:%E7%89%B9%E8%89%B2%E5%85%A7%E5%AE%B9",
+    "url": "https://zh.wikipedia.org/wiki/Portal:%E7%89%B9%E8%89%B2%E5%85%A7%E5%AE%B9"
+  },
+  {
+    "text": "新闻动态",
+    "href": "/wiki/Portal:%E6%96%B0%E8%81%9E%E5%8B%95%E6%85%8B",
+    "url": "https://zh.wikipedia.org/wiki/Portal:%E6%96%B0%E8%81%9E%E5%8B%95%E6%85%8B"
+  },
+  {
+    "text": "随机条目",
+    "href": "/wiki/Special:Random",
+    "url": "https://zh.wikipedia.org/wiki/Special:Random"
+  },
+  {
+    "text": "联络我们",
+    "href": "/wiki/Wikipedia:%E8%81%94%E7%BB%9C%E6%88%91%E4%BB%AC",
+    "url": "https://zh.wikipedia.org/wiki/Wikipedia:%E8%81%94%E7%BB%9C%E6%88%91%E4%BB%AC"
+  },
+  {
+    "text": "关于维基百科",
+    "href": "/wiki/Wikipedia:%E5%85%B3%E4%BA%8E",
+    "url": "https://zh.wikipedia.org/wiki/Wikipedia:%E5%85%B3%E4%BA%8E"
+  },
+  {
+    "text": "帮助",
+    "href": "/wiki/Help:%E9%A6%96%E9%A1%B5",
+    "url": "https://zh.wikipedia.org/wiki/Help:%E9%A6%96%E9%A1%B5"
+  },
+  {
+    "text": "维基社群",
+    "href": "/wiki/Wikipedia:%E7%A4%BE%E7%BE%A4%E9%A6%96%E9%A1%B5",
+    "url": "https://zh.wikipedia.org/wiki/Wikipedia:%E7%A4%BE%E7%BE%A4%E9%A6%96%E9%A1%B5"
+  },
+  {
+    "text": "编辑入门",
+    "href": "/wiki/Help:%E5%85%A5%E9%97%A8",
+    "url": "https://zh.wikipedia.org/wiki/Help:%E5%85%A5%E9%97%A8"
+  },
+  {
+    "text": "互助客栈",
+    "href": "/wiki/Wikipedia:%E4%BA%92%E5%8A%A9%E5%AE%A2%E6%A0%88",
+    "url": "https://zh.wikipedia.org/wiki/Wikipedia:%E4%BA%92%E5%8A%A9%E5%AE%A2%E6%A0%88"
+  },
+  {
+    "text": "IRC即时聊天",
+    "href": "/wiki/Wikipedia:IRC%E8%81%8A%E5%A4%A9%E9%A2%91%E9%81%93",
+    "url": "https://zh.wikipedia.org/wiki/Wikipedia:IRC%E8%81%8A%E5%A4%A9%E9%A2%91%E9%81%93"
+  },
+  {
+    "text": "最近更改",
+    "href": "/wiki/Special:RecentChanges",
+    "url": "https://zh.wikipedia.org/wiki/Special:RecentChanges"
+  },
+  {
+    "text": "特殊页面",
+    "href": "/wiki/Special:SpecialPages",
+    "url": "https://zh.wikipedia.org/wiki/Special:SpecialPages"
+  },
+  {
+    "text": "",
+    "href": "/wiki/Wikipedia:%E9%A6%96%E9%A1%B5",
+    "url": "https://zh.wikipedia.org/wiki/Wikipedia:%E9%A6%96%E9%A1%B5"
+  },
+  {
+    "text": "搜索",
+    "href": "/wiki/Special:Search",
+    "url": "https://zh.wikipedia.org/wiki/Special:Search"
+  },
+  {
+    "text": "资助维基百科",
+    "href": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=zh.wikipedia.org&uselang=zh",
+    "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=zh.wikipedia.org&uselang=zh"
+  },
+  {
+    "text": "创建账号",
+    "href": "/w/index.php?title=Special:CreateAccount&returnto=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/w/index.php?title=Special:CreateAccount&returnto=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "登录",
+    "href": "/w/index.php?title=Special:UserLogin&returnto=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "资助维基百科",
+    "href": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=zh.wikipedia.org&uselang=zh",
+    "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=zh.wikipedia.org&uselang=zh"
+  },
+  {
+    "text": "创建账号",
+    "href": "/w/index.php?title=Special:CreateAccount&returnto=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/w/index.php?title=Special:CreateAccount&returnto=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "登录",
+    "href": "/w/index.php?title=Special:UserLogin&returnto=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "序言",
+    "href": "#",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "1\n\t\t\t\t历史",
+    "href": "#历史",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#历史"
+  },
+  {
+    "text": "2\n\t\t\t\t影响与评价",
+    "href": "#影响与评价",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#影响与评价"
+  },
+  {
+    "text": "3\n\t\t\t\t参考文献",
+    "href": "#参考文献",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#参考文献"
+  },
+  {
+    "text": "4\n\t\t\t\t外部链接",
+    "href": "#外部链接",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#外部链接"
+  },
+  {
+    "text": "English",
+    "href": "https://en.wikipedia.org/wiki/Angang_Constitution",
+    "url": "https://en.wikipedia.org/wiki/Angang_Constitution"
+  },
+  {
+    "text": "Português",
+    "href": "https://pt.wikipedia.org/wiki/Constitui%C3%A7%C3%A3o_Ansteel",
+    "url": "https://pt.wikipedia.org/wiki/Constitui%C3%A7%C3%A3o_Ansteel"
+  },
+  {
+    "text": "编辑链接",
+    "href": "https://www.wikidata.org/wiki/Special:EntityPage/Q55696925#sitelinks-wikipedia",
+    "url": "https://www.wikidata.org/wiki/Special:EntityPage/Q55696925#sitelinks-wikipedia"
+  },
+  {
+    "text": "条目",
+    "href": "/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "讨论",
+    "href": "/wiki/Talk:%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/wiki/Talk:%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "不转换",
+    "href": "/zh/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/zh/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "简体",
+    "href": "/zh-hans/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/zh-hans/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "繁體",
+    "href": "/zh-hant/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/zh-hant/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "大陆简体",
+    "href": "/zh-cn/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/zh-cn/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "香港繁體",
+    "href": "/zh-hk/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/zh-hk/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "澳門繁體",
+    "href": "/zh-mo/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/zh-mo/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "大马简体",
+    "href": "/zh-my/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/zh-my/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "新加坡简体",
+    "href": "/zh-sg/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/zh-sg/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "臺灣正體",
+    "href": "/zh-tw/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/zh-tw/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "阅读",
+    "href": "/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "编辑",
+    "href": "/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=edit",
+    "url": "https://zh.wikipedia.org/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=edit"
+  },
+  {
+    "text": "查看历史",
+    "href": "/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=history",
+    "url": "https://zh.wikipedia.org/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=history"
+  },
+  {
+    "text": "保存",
+    "href": "#",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "阅读",
+    "href": "/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "编辑",
+    "href": "/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=edit",
+    "url": "https://zh.wikipedia.org/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=edit"
+  },
+  {
+    "text": "查看历史",
+    "href": "/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=history",
+    "url": "https://zh.wikipedia.org/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=history"
+  },
+  {
+    "text": "保存",
+    "href": "#",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "链入页面",
+    "href": "/wiki/Special:WhatLinksHere/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/wiki/Special:WhatLinksHere/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "相关更改",
+    "href": "/wiki/Special:RecentChangesLinked/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95",
+    "url": "https://zh.wikipedia.org/wiki/Special:RecentChangesLinked/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "上传文件",
+    "href": "//zh.wikipedia.org/wiki/Project:上传",
+    "url": "https://zh.wikipedia.org/wiki/Project:上传"
+  },
+  {
+    "text": "固定链接",
+    "href": "/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&oldid=95228655",
+    "url": "https://zh.wikipedia.org/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&oldid=95228655"
+  },
+  {
+    "text": "页面信息",
+    "href": "/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=info",
+    "url": "https://zh.wikipedia.org/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=info"
+  },
+  {
+    "text": "引用此页",
+    "href": "/w/index.php?title=Special:CiteThisPage&page=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&id=95228655&wpFormIdentifier=titleform",
+    "url": "https://zh.wikipedia.org/w/index.php?title=Special:CiteThisPage&page=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&id=95228655&wpFormIdentifier=titleform"
+  },
+  {
+    "text": "获取短链接",
+    "href": "/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fzh.wikipedia.org%2Fwiki%2F%25E9%259E%258D%25E9%2592%25A2%25E5%25AE%25AA%25E6%25B3%2595",
+    "url": "https://zh.wikipedia.org/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fzh.wikipedia.org%2Fwiki%2F%25E9%259E%258D%25E9%2592%25A2%25E5%25AE%25AA%25E6%25B3%2595"
+  },
+  {
+    "text": "下载为PDF",
+    "href": "/w/index.php?title=Special:DownloadAsPdf&page=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=show-download-screen",
+    "url": "https://zh.wikipedia.org/w/index.php?title=Special:DownloadAsPdf&page=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=show-download-screen"
+  },
+  {
+    "text": "打印页面",
+    "href": "javascript:print();",
+    "url": "javascript:print();"
+  },
+  {
+    "text": "维基数据项目",
+    "href": "https://www.wikidata.org/wiki/Special:EntityPage/Q55696925",
+    "url": "https://www.wikidata.org/wiki/Special:EntityPage/Q55696925"
+  },
+  {
+    "text": "",
+    "href": "/wiki/File:CRT%E6%89%AB%E6%8F%8F%E7%BA%BF%E4%B8%8B%E7%9A%84%E5%B7%A5%E4%BA%BA%E4%B8%8E%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95.png",
+    "url": "https://zh.wikipedia.org/wiki/File:CRT%E6%89%AB%E6%8F%8F%E7%BA%BF%E4%B8%8B%E7%9A%84%E5%B7%A5%E4%BA%BA%E4%B8%8E%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95.png"
+  },
+  {
+    "text": "辽宁省鞍山市",
+    "href": "/wiki/%E9%9E%8D%E5%B1%B1%E5%B8%82",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E5%B1%B1%E5%B8%82"
+  },
+  {
+    "text": "鞍山钢铁公司",
+    "href": "/wiki/%E9%9E%8D%E5%B1%B1%E9%92%A2%E9%93%81%E5%85%AC%E5%8F%B8",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E5%B1%B1%E9%92%A2%E9%93%81%E5%85%AC%E5%8F%B8"
+  },
+  {
+    "text": "党",
+    "href": "/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A"
+  },
+  {
+    "text": "编辑",
+    "href": "/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=edit&section=1",
+    "url": "https://zh.wikipedia.org/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=edit&section=1"
+  },
+  {
+    "text": "[1]",
+    "href": "#cite_note-1",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_note-1"
+  },
+  {
+    "text": "党",
+    "href": "/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A"
+  },
+  {
+    "text": "[2]",
+    "href": "#cite_note-2",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_note-2"
+  },
+  {
+    "text": "工业七十条",
+    "href": "/wiki/%E5%B7%A5%E4%B8%9A%E4%B8%83%E5%8D%81%E6%9D%A1",
+    "url": "https://zh.wikipedia.org/wiki/%E5%B7%A5%E4%B8%9A%E4%B8%83%E5%8D%81%E6%9D%A1"
+  },
+  {
+    "text": "人民日报",
+    "href": "/wiki/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5"
+  },
+  {
+    "text": "[3]",
+    "href": "#cite_note-3",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_note-3"
+  },
+  {
+    "text": "编辑",
+    "href": "/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=edit&section=2",
+    "url": "https://zh.wikipedia.org/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=edit&section=2"
+  },
+  {
+    "text": "[4]",
+    "href": "#cite_note-4",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_note-4"
+  },
+  {
+    "text": "华为基本法",
+    "href": "/w/index.php?title=%E5%8D%8E%E4%B8%BA%E5%9F%BA%E6%9C%AC%E6%B3%95&action=edit&redlink=1",
+    "url": "https://zh.wikipedia.org/w/index.php?title=%E5%8D%8E%E4%B8%BA%E5%9F%BA%E6%9C%AC%E6%B3%95&action=edit&redlink=1"
+  },
+  {
+    "text": "吴春波",
+    "href": "/w/index.php?title=%E5%90%B4%E6%98%A5%E6%B3%A2&action=edit&redlink=1",
+    "url": "https://zh.wikipedia.org/w/index.php?title=%E5%90%B4%E6%98%A5%E6%B3%A2&action=edit&redlink=1"
+  },
+  {
+    "text": "崔之元",
+    "href": "/wiki/%E5%B4%94%E4%B9%8B%E5%85%83",
+    "url": "https://zh.wikipedia.org/wiki/%E5%B4%94%E4%B9%8B%E5%85%83"
+  },
+  {
+    "text": "后福特主义",
+    "href": "/w/index.php?title=%E5%90%8E%E7%A6%8F%E7%89%B9%E4%B8%BB%E4%B9%89&action=edit&redlink=1",
+    "url": "https://zh.wikipedia.org/w/index.php?title=%E5%90%8E%E7%A6%8F%E7%89%B9%E4%B8%BB%E4%B9%89&action=edit&redlink=1"
+  },
+  {
+    "text": "汪丁丁",
+    "href": "/wiki/%E6%B1%AA%E4%B8%81%E4%B8%81",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B1%AA%E4%B8%81%E4%B8%81"
+  },
+  {
+    "text": "福特主义",
+    "href": "/wiki/%E7%A6%8F%E7%89%B9%E4%B8%BB%E4%B9%89",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E7%89%B9%E4%B8%BB%E4%B9%89"
+  },
+  {
+    "text": "后福特主义",
+    "href": "/w/index.php?title=%E5%90%8E%E7%A6%8F%E7%89%B9%E4%B8%BB%E4%B9%89&action=edit&redlink=1",
+    "url": "https://zh.wikipedia.org/w/index.php?title=%E5%90%8E%E7%A6%8F%E7%89%B9%E4%B8%BB%E4%B9%89&action=edit&redlink=1"
+  },
+  {
+    "text": "崔之元",
+    "href": "/wiki/%E5%B4%94%E4%B9%8B%E5%85%83",
+    "url": "https://zh.wikipedia.org/wiki/%E5%B4%94%E4%B9%8B%E5%85%83"
+  },
+  {
+    "text": "福特主义",
+    "href": "/wiki/%E7%A6%8F%E7%89%B9%E4%B8%BB%E4%B9%89",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E7%89%B9%E4%B8%BB%E4%B9%89"
+  },
+  {
+    "text": "分工理论",
+    "href": "/wiki/%E5%88%86%E5%B7%A5",
+    "url": "https://zh.wikipedia.org/wiki/%E5%88%86%E5%B7%A5"
+  },
+  {
+    "text": "[5]",
+    "href": "#cite_note-5",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_note-5"
+  },
+  {
+    "text": "[6]",
+    "href": "#cite_note-6",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_note-6"
+  },
+  {
+    "text": "[7]",
+    "href": "#cite_note-7",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_note-7"
+  },
+  {
+    "text": "张春桥",
+    "href": "/wiki/%E5%BC%A0%E6%98%A5%E6%A1%A5",
+    "url": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%98%A5%E6%A1%A5"
+  },
+  {
+    "text": "《社会主义政治经济学》",
+    "href": "/wiki/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E6%94%BF%E6%B2%BB%E7%BB%8F%E6%B5%8E%E5%AD%A6_(%E4%B8%8A%E6%B5%B7%E7%89%88)",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E6%94%BF%E6%B2%BB%E7%BB%8F%E6%B5%8E%E5%AD%A6_(%E4%B8%8A%E6%B5%B7%E7%89%88)"
+  },
+  {
+    "text": "毛主席",
+    "href": "/wiki/%E6%AF%9B%E6%B3%BD%E4%B8%9C",
+    "url": "https://zh.wikipedia.org/wiki/%E6%AF%9B%E6%B3%BD%E4%B8%9C"
+  },
+  {
+    "text": "社会主义",
+    "href": "/wiki/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89"
+  },
+  {
+    "text": "无产阶级",
+    "href": "/wiki/%E6%97%A0%E4%BA%A7%E9%98%B6%E7%BA%A7",
+    "url": "https://zh.wikipedia.org/wiki/%E6%97%A0%E4%BA%A7%E9%98%B6%E7%BA%A7"
+  },
+  {
+    "text": "资产阶级",
+    "href": "/wiki/%E5%85%9A%E5%86%85%E8%B5%84%E4%BA%A7%E9%98%B6%E7%BA%A7",
+    "url": "https://zh.wikipedia.org/wiki/%E5%85%9A%E5%86%85%E8%B5%84%E4%BA%A7%E9%98%B6%E7%BA%A7"
+  },
+  {
+    "text": "全面专政",
+    "href": "/wiki/%E5%85%A8%E9%9D%A2%E4%B8%93%E6%94%BF%E8%AE%BA",
+    "url": "https://zh.wikipedia.org/wiki/%E5%85%A8%E9%9D%A2%E4%B8%93%E6%94%BF%E8%AE%BA"
+  },
+  {
+    "text": "[8]",
+    "href": "#cite_note-8",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_note-8"
+  },
+  {
+    "text": "编辑",
+    "href": "/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=edit&section=3",
+    "url": "https://zh.wikipedia.org/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=edit&section=3"
+  },
+  {
+    "text": "^",
+    "href": "#cite_ref-1",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_ref-1"
+  },
+  {
+    "text": "对《鞍山市委关于工业战线上的技术革新和技术革命运动开展情况的报告》的批语",
+    "href": "https://www.marxists.org/chinese/maozedong/1968/4-161.htm",
+    "url": "https://www.marxists.org/chinese/maozedong/1968/4-161.htm"
+  },
+  {
+    "text": "马克思主义文库",
+    "href": "/wiki/%E9%A9%AC%E5%85%8B%E6%80%9D%E4%B8%BB%E4%B9%89%E6%96%87%E5%BA%93",
+    "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%E6%80%9D%E4%B8%BB%E4%B9%89%E6%96%87%E5%BA%93"
+  },
+  {
+    "text": "存档",
+    "href": "https://web.archive.org/web/20230405225534/https://www.marxists.org/chinese/maozedong/1968/4-161.htm",
+    "url": "https://web.archive.org/web/20230405225534/https://www.marxists.org/chinese/maozedong/1968/4-161.htm"
+  },
+  {
+    "text": "^",
+    "href": "#cite_ref-2",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_ref-2"
+  },
+  {
+    "text": "^",
+    "href": "#cite_ref-3",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_ref-3"
+  },
+  {
+    "text": "^",
+    "href": "#cite_ref-4",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_ref-4"
+  },
+  {
+    "text": "引外莫忘扬内",
+    "href": "https://pay.cnki.net/zscsdoc/download?filename=QIGL198612015&dbtype=CJFD&plat=xuewen&flag=xuewen",
+    "url": "https://pay.cnki.net/zscsdoc/download?filename=QIGL198612015&dbtype=CJFD&plat=xuewen&flag=xuewen"
+  },
+  {
+    "text": "失效連結",
+    "href": "/wiki/Wikipedia:%E5%A4%B1%E6%95%88%E9%93%BE%E6%8E%A5",
+    "url": "https://zh.wikipedia.org/wiki/Wikipedia:%E5%A4%B1%E6%95%88%E9%93%BE%E6%8E%A5"
+  },
+  {
+    "text": "^",
+    "href": "#cite_ref-5",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_ref-5"
+  },
+  {
+    "text": "^",
+    "href": "#cite_ref-6",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_ref-6"
+  },
+  {
+    "text": "崔之元：鞍钢宪法与后福特主义",
+    "href": "https://web.archive.org/web/20220624005200/https://www.guancha.cn/CuiZhiYuan/2017_04_01_401608.shtml",
+    "url": "https://web.archive.org/web/20220624005200/https://www.guancha.cn/CuiZhiYuan/2017_04_01_401608.shtml"
+  },
+  {
+    "text": "原始内容",
+    "href": "https://www.guancha.cn/CuiZhiYuan/2017_04_01_401608.shtml",
+    "url": "https://www.guancha.cn/CuiZhiYuan/2017_04_01_401608.shtml"
+  },
+  {
+    "text": "^",
+    "href": "#cite_ref-7",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_ref-7"
+  },
+  {
+    "text": "^",
+    "href": "#cite_ref-8",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95#cite_ref-8"
+  },
+  {
+    "text": "编辑",
+    "href": "/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=edit&section=4",
+    "url": "https://zh.wikipedia.org/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&action=edit&section=4"
+  },
+  {
+    "text": "维基文库",
+    "href": "/wiki/%E7%BB%B4%E5%9F%BA%E6%96%87%E5%BA%93",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%9F%BA%E6%96%87%E5%BA%93"
+  },
+  {
+    "text": "鞍山市委关于工业战线上的技术革新和技术革命运动开展情况的报告",
+    "href": "https://zh.wikisource.org/wiki/%E9%9E%8D%E5%B1%B1%E5%B8%82%E5%A7%94%E5%85%B3%E4%BA%8E%E5%B7%A5%E4%B8%9A%E6%88%98%E7%BA%BF%E4%B8%8A%E7%9A%84%E6%8A%80%E6%9C%AF%E9%9D%A9%E6%96%B0%E5%92%8C%E6%8A%80%E6%9C%AF%E9%9D%A9%E5%91%BD%E8%BF%90%E5%8A%A8%E5%BC%80%E5%B1%95%E6%83%85%E5%86%B5%E7%9A%84%E6%8A%A5%E5%91%8A",
+    "url": "https://zh.wikisource.org/wiki/%E9%9E%8D%E5%B1%B1%E5%B8%82%E5%A7%94%E5%85%B3%E4%BA%8E%E5%B7%A5%E4%B8%9A%E6%88%98%E7%BA%BF%E4%B8%8A%E7%9A%84%E6%8A%80%E6%9C%AF%E9%9D%A9%E6%96%B0%E5%92%8C%E6%8A%80%E6%9C%AF%E9%9D%A9%E5%91%BD%E8%BF%90%E5%8A%A8%E5%BC%80%E5%B1%95%E6%83%85%E5%86%B5%E7%9A%84%E6%8A%A5%E5%91%8A"
+  },
+  {
+    "text": "查",
+    "href": "/wiki/Template:Maoism",
+    "url": "https://zh.wikipedia.org/wiki/Template:Maoism"
+  },
+  {
+    "text": "论",
+    "href": "/w/index.php?title=Template_talk:Maoism&action=edit&redlink=1",
+    "url": "https://zh.wikipedia.org/w/index.php?title=Template_talk:Maoism&action=edit&redlink=1"
+  },
+  {
+    "text": "编",
+    "href": "/wiki/Special:EditPage/Template:Maoism",
+    "url": "https://zh.wikipedia.org/wiki/Special:EditPage/Template:Maoism"
+  },
+  {
+    "text": "毛泽东思想",
+    "href": "/wiki/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%80%9D%E6%83%B3",
+    "url": "https://zh.wikipedia.org/wiki/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%80%9D%E6%83%B3"
+  },
+  {
+    "text": "新民主主义",
+    "href": "/wiki/%E6%96%B0%E6%B0%91%E4%B8%BB%E4%B8%BB%E4%B9%89",
+    "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%B0%91%E4%B8%BB%E4%B8%BB%E4%B9%89"
+  },
+  {
+    "text": "人民民主专政",
+    "href": "/wiki/%E4%BA%BA%E6%B0%91%E6%B0%91%E4%B8%BB%E4%B8%93%E6%94%BF",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E6%B0%91%E6%B0%91%E4%B8%BB%E4%B8%93%E6%94%BF"
+  },
+  {
+    "text": "群众路线",
+    "href": "/wiki/%E7%BE%A4%E4%BC%97%E8%B7%AF%E7%BA%BF",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BE%A4%E4%BC%97%E8%B7%AF%E7%BA%BF"
+  },
+  {
+    "text": "統一戰線",
+    "href": "/wiki/%E7%B5%B1%E4%B8%80%E6%88%B0%E7%B7%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E7%B5%B1%E4%B8%80%E6%88%B0%E7%B7%9A"
+  },
+  {
+    "text": "革命根据地",
+    "href": "/wiki/%E9%9D%A9%E5%91%BD%E6%A0%B9%E6%8D%AE%E5%9C%B0",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9D%A9%E5%91%BD%E6%A0%B9%E6%8D%AE%E5%9C%B0"
+  },
+  {
+    "text": "人民战争",
+    "href": "/wiki/%E4%BA%BA%E6%B0%91%E6%88%98%E4%BA%89",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E6%B0%91%E6%88%98%E4%BA%89"
+  },
+  {
+    "text": "批评和自我批评",
+    "href": "/wiki/%E6%89%B9%E8%AF%84%E5%92%8C%E8%87%AA%E6%88%91%E6%89%B9%E8%AF%84",
+    "url": "https://zh.wikipedia.org/wiki/%E6%89%B9%E8%AF%84%E5%92%8C%E8%87%AA%E6%88%91%E6%89%B9%E8%AF%84"
+  },
+  {
+    "text": "百花齐放、百家争鸣",
+    "href": "/wiki/%E7%99%BE%E8%8A%B1%E9%BD%90%E6%94%BE%E3%80%81%E7%99%BE%E5%AE%B6%E4%BA%89%E9%B8%A3",
+    "url": "https://zh.wikipedia.org/wiki/%E7%99%BE%E8%8A%B1%E9%BD%90%E6%94%BE%E3%80%81%E7%99%BE%E5%AE%B6%E4%BA%89%E9%B8%A3"
+  },
+  {
+    "text": "敌我矛盾和人民内部矛盾",
+    "href": "/wiki/%E6%95%8C%E6%88%91%E7%9F%9B%E7%9B%BE%E5%92%8C%E4%BA%BA%E6%B0%91%E5%86%85%E9%83%A8%E7%9F%9B%E7%9B%BE",
+    "url": "https://zh.wikipedia.org/wiki/%E6%95%8C%E6%88%91%E7%9F%9B%E7%9B%BE%E5%92%8C%E4%BA%BA%E6%B0%91%E5%86%85%E9%83%A8%E7%9F%9B%E7%9B%BE"
+  },
+  {
+    "text": "无产阶级专政下继续革命",
+    "href": "/wiki/%E7%BB%A7%E7%BB%AD%E9%9D%A9%E5%91%BD%E8%AE%BA",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BB%A7%E7%BB%AD%E9%9D%A9%E5%91%BD%E8%AE%BA"
+  },
+  {
+    "text": "群眾專政",
+    "href": "/wiki/%E7%BE%A4%E7%9C%BE%E5%B0%88%E6%94%BF",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BE%A4%E7%9C%BE%E5%B0%88%E6%94%BF"
+  },
+  {
+    "text": "十次路线斗争",
+    "href": "/wiki/%E5%8D%81%E6%AC%A1%E8%B7%AF%E7%BA%BF%E6%96%97%E4%BA%89",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8D%81%E6%AC%A1%E8%B7%AF%E7%BA%BF%E6%96%97%E4%BA%89"
+  },
+  {
+    "text": "三个世界",
+    "href": "/wiki/%E4%B8%89%E4%B8%AA%E4%B8%96%E7%95%8C_(%E6%AF%9B%E6%B3%BD%E4%B8%9C)",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E4%B8%AA%E4%B8%96%E7%95%8C_(%E6%AF%9B%E6%B3%BD%E4%B8%9C)"
+  },
+  {
+    "text": "走资本主义道路的当权派",
+    "href": "/wiki/%E8%B5%B0%E8%B5%84%E6%B4%BE",
+    "url": "https://zh.wikipedia.org/wiki/%E8%B5%B0%E8%B5%84%E6%B4%BE"
+  },
+  {
+    "text": "党内资产阶级",
+    "href": "/wiki/%E5%85%9A%E5%86%85%E8%B5%84%E4%BA%A7%E9%98%B6%E7%BA%A7",
+    "url": "https://zh.wikipedia.org/wiki/%E5%85%9A%E5%86%85%E8%B5%84%E4%BA%A7%E9%98%B6%E7%BA%A7"
+  },
+  {
+    "text": "中国社会各阶级的分析",
+    "href": "/wiki/%E4%B8%AD%E5%9B%BD%E7%A4%BE%E4%BC%9A%E5%90%84%E9%98%B6%E7%BA%A7%E7%9A%84%E5%88%86%E6%9E%90",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E7%A4%BE%E4%BC%9A%E5%90%84%E9%98%B6%E7%BA%A7%E7%9A%84%E5%88%86%E6%9E%90"
+  },
+  {
+    "text": "湖南农民运动考察报告",
+    "href": "/wiki/%E6%B9%96%E5%8D%97%E5%86%9C%E6%B0%91%E8%BF%90%E5%8A%A8%E8%80%83%E5%AF%9F%E6%8A%A5%E5%91%8A",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B9%96%E5%8D%97%E5%86%9C%E6%B0%91%E8%BF%90%E5%8A%A8%E8%80%83%E5%AF%9F%E6%8A%A5%E5%91%8A"
+  },
+  {
+    "text": "論持久戰",
+    "href": "/wiki/%E8%AB%96%E6%8C%81%E4%B9%85%E6%88%B0",
+    "url": "https://zh.wikipedia.org/wiki/%E8%AB%96%E6%8C%81%E4%B9%85%E6%88%B0"
+  },
+  {
+    "text": "矛盾论",
+    "href": "/wiki/%E7%9F%9B%E7%9B%BE%E8%AE%BA",
+    "url": "https://zh.wikipedia.org/wiki/%E7%9F%9B%E7%9B%BE%E8%AE%BA"
+  },
+  {
+    "text": "实践论",
+    "href": "/wiki/%E5%AE%9E%E8%B7%B5%E8%AE%BA",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AE%9E%E8%B7%B5%E8%AE%BA"
+  },
+  {
+    "text": "中国革命和中国共产党",
+    "href": "/wiki/%E4%B8%AD%E5%9B%BD%E9%9D%A9%E5%91%BD%E5%92%8C%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E9%9D%A9%E5%91%BD%E5%92%8C%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A"
+  },
+  {
+    "text": "新民主主义论",
+    "href": "/wiki/%E6%96%B0%E6%B0%91%E4%B8%BB%E4%B8%BB%E4%B9%89%E8%AE%BA",
+    "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%B0%91%E4%B8%BB%E4%B8%BB%E4%B9%89%E8%AE%BA"
+  },
+  {
+    "text": "在延安文艺座谈会上的讲话",
+    "href": "/wiki/%E5%9C%A8%E5%BB%B6%E5%AE%89%E6%96%87%E8%89%BA%E5%BA%A7%E8%B0%88%E4%BC%9A%E4%B8%8A%E7%9A%84%E8%AE%B2%E8%AF%9D",
+    "url": "https://zh.wikipedia.org/wiki/%E5%9C%A8%E5%BB%B6%E5%AE%89%E6%96%87%E8%89%BA%E5%BA%A7%E8%B0%88%E4%BC%9A%E4%B8%8A%E7%9A%84%E8%AE%B2%E8%AF%9D"
+  },
+  {
+    "text": "论十大关系",
+    "href": "/wiki/%E8%AE%BA%E5%8D%81%E5%A4%A7%E5%85%B3%E7%B3%BB",
+    "url": "https://zh.wikipedia.org/wiki/%E8%AE%BA%E5%8D%81%E5%A4%A7%E5%85%B3%E7%B3%BB"
+  },
+  {
+    "text": "关于正确处理人民内部矛盾的问题",
+    "href": "/wiki/%E5%85%B3%E4%BA%8E%E6%AD%A3%E7%A1%AE%E5%A4%84%E7%90%86%E4%BA%BA%E6%B0%91%E5%86%85%E9%83%A8%E7%9F%9B%E7%9B%BE%E7%9A%84%E9%97%AE%E9%A2%98",
+    "url": "https://zh.wikipedia.org/wiki/%E5%85%B3%E4%BA%8E%E6%AD%A3%E7%A1%AE%E5%A4%84%E7%90%86%E4%BA%BA%E6%B0%91%E5%86%85%E9%83%A8%E7%9F%9B%E7%9B%BE%E7%9A%84%E9%97%AE%E9%A2%98"
+  },
+  {
+    "text": "读社会主义政治经济学批注和谈话",
+    "href": "/wiki/%E8%AF%BB%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E6%94%BF%E6%B2%BB%E7%BB%8F%E6%B5%8E%E5%AD%A6%E6%89%B9%E6%B3%A8%E5%92%8C%E8%B0%88%E8%AF%9D",
+    "url": "https://zh.wikipedia.org/wiki/%E8%AF%BB%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E6%94%BF%E6%B2%BB%E7%BB%8F%E6%B5%8E%E5%AD%A6%E6%89%B9%E6%B3%A8%E5%92%8C%E8%B0%88%E8%AF%9D"
+  },
+  {
+    "text": "毛主席重要指示",
+    "href": "/wiki/%E6%AF%9B%E4%B8%BB%E5%B8%AD%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA",
+    "url": "https://zh.wikipedia.org/wiki/%E6%AF%9B%E4%B8%BB%E5%B8%AD%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA"
+  },
+  {
+    "text": "历史性八文",
+    "href": "/wiki/%E5%8E%86%E5%8F%B2%E6%80%A7%E5%85%AB%E6%96%87%E4%BB%B6",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8E%86%E5%8F%B2%E6%80%A7%E5%85%AB%E6%96%87%E4%BB%B6"
+  },
+  {
+    "text": "菲律宾社会与革命",
+    "href": "/wiki/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E7%A4%BE%E4%BC%9A%E4%B8%8E%E9%9D%A9%E5%91%BD",
+    "url": "https://zh.wikipedia.org/wiki/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E7%A4%BE%E4%BC%9A%E4%B8%8E%E9%9D%A9%E5%91%BD"
+  },
+  {
+    "text": "毛泽东",
+    "href": "/wiki/%E6%AF%9B%E6%B3%BD%E4%B8%9C",
+    "url": "https://zh.wikipedia.org/wiki/%E6%AF%9B%E6%B3%BD%E4%B8%9C"
+  },
+  {
+    "text": "陈伯达",
+    "href": "/wiki/%E9%99%88%E4%BC%AF%E8%BE%BE",
+    "url": "https://zh.wikipedia.org/wiki/%E9%99%88%E4%BC%AF%E8%BE%BE"
+  },
+  {
+    "text": "张春桥",
+    "href": "/wiki/%E5%BC%A0%E6%98%A5%E6%A1%A5",
+    "url": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%98%A5%E6%A1%A5"
+  },
+  {
+    "text": "姚文元",
+    "href": "/wiki/%E5%A7%9A%E6%96%87%E5%85%83",
+    "url": "https://zh.wikipedia.org/wiki/%E5%A7%9A%E6%96%87%E5%85%83"
+  },
+  {
+    "text": "江青",
+    "href": "/wiki/%E6%B1%9F%E9%9D%92",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E9%9D%92"
+  },
+  {
+    "text": "林彪",
+    "href": "/wiki/%E6%9E%97%E5%BD%AA",
+    "url": "https://zh.wikipedia.org/wiki/%E6%9E%97%E5%BD%AA"
+  },
+  {
+    "text": "华国锋",
+    "href": "/wiki/%E5%8D%8E%E5%9B%BD%E9%94%8B",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E5%9B%BD%E9%94%8B"
+  },
+  {
+    "text": "陈平",
+    "href": "/wiki/%E9%99%B3%E5%B9%B3_(1924%E5%B9%B4)",
+    "url": "https://zh.wikipedia.org/wiki/%E9%99%B3%E5%B9%B3_(1924%E5%B9%B4)"
+  },
+  {
+    "text": "皮埃尔·穆莱莱",
+    "href": "/wiki/%E7%9A%AE%E5%9F%83%E5%B0%94%C2%B7%E7%A9%86%E8%8E%B1%E8%8E%B1",
+    "url": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E5%9F%83%E5%B0%94%C2%B7%E7%A9%86%E8%8E%B1%E8%8E%B1"
+  },
+  {
+    "text": "佩德罗·波马尔",
+    "href": "/wiki/%E4%BD%A9%E5%BE%B7%E7%BD%97%C2%B7%E6%B3%A2%E9%A9%AC%E5%B0%94",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BD%A9%E5%BE%B7%E7%BD%97%C2%B7%E6%B3%A2%E9%A9%AC%E5%B0%94"
+  },
+  {
+    "text": "纳加林·桑穆加塔桑",
+    "href": "/wiki/%E7%BA%B3%E5%8A%A0%E6%9E%97%C2%B7%E6%A1%91%E7%A9%86%E5%8A%A0%E5%A1%94%E6%A1%91",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E5%8A%A0%E6%9E%97%C2%B7%E6%A1%91%E7%A9%86%E5%8A%A0%E5%A1%94%E6%A1%91"
+  },
+  {
+    "text": "阿克拉姆·亚里",
+    "href": "/wiki/%E9%98%BF%E5%85%8B%E6%8B%89%E5%A7%86%C2%B7%E4%BA%9A%E9%87%8C",
+    "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%85%8B%E6%8B%89%E5%A7%86%C2%B7%E4%BA%9A%E9%87%8C"
+  },
+  {
+    "text": "阿维马埃尔·古斯曼",
+    "href": "/wiki/%E9%98%BF%E7%BB%B4%E9%A9%AC%E5%9F%83%E5%B0%94%C2%B7%E5%8F%A4%E6%96%AF%E6%9B%BC",
+    "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E7%BB%B4%E9%A9%AC%E5%9F%83%E5%B0%94%C2%B7%E5%8F%A4%E6%96%AF%E6%9B%BC"
+  },
+  {
+    "text": "易卜拉欣·凯帕卡亚",
+    "href": "/wiki/%E6%98%93%E5%8D%9C%E6%8B%89%E6%AC%A3%C2%B7%E5%87%AF%E5%B8%95%E5%8D%A1%E4%BA%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E6%98%93%E5%8D%9C%E6%8B%89%E6%AC%A3%C2%B7%E5%87%AF%E5%B8%95%E5%8D%A1%E4%BA%9A"
+  },
+  {
+    "text": "查鲁·马宗达",
+    "href": "/wiki/%E6%9F%A5%E9%B2%81%C2%B7%E9%A9%AC%E5%AE%97%E8%BE%BE",
+    "url": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E9%B2%81%C2%B7%E9%A9%AC%E5%AE%97%E8%BE%BE"
+  },
+  {
+    "text": "康奈·柴特吉",
+    "href": "/wiki/%E5%BA%B7%E5%A5%88%C2%B7%E6%9F%B4%E7%89%B9%E5%90%89",
+    "url": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E5%A5%88%C2%B7%E6%9F%B4%E7%89%B9%E5%90%89"
+  },
+  {
+    "text": "贾纳帕蒂",
+    "href": "/wiki/%E8%B4%BE%E7%BA%B3%E5%B8%95%E8%92%82",
+    "url": "https://zh.wikipedia.org/wiki/%E8%B4%BE%E7%BA%B3%E5%B8%95%E8%92%82"
+  },
+  {
+    "text": "巴萨瓦拉吉",
+    "href": "/wiki/%E5%8D%97%E5%B7%B4%E6%8B%89%C2%B7%E5%85%8B%E8%90%A8%E7%93%A6%C2%B7%E6%8B%89%E5%A5%A5",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%B7%B4%E6%8B%89%C2%B7%E5%85%8B%E8%90%A8%E7%93%A6%C2%B7%E6%8B%89%E5%A5%A5"
+  },
+  {
+    "text": "斯拉吉·斯卡德尔",
+    "href": "/wiki/%E6%96%AF%E6%8B%89%E5%90%89%C2%B7%E6%96%AF%E5%8D%A1%E5%BE%B7%E5%B0%94",
+    "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E6%8B%89%E5%90%89%C2%B7%E6%96%AF%E5%8D%A1%E5%BE%B7%E5%B0%94"
+  },
+  {
+    "text": "皮埃尔·穆里勒",
+    "href": "/wiki/%E7%9A%AE%E5%9F%83%E5%B0%94%C2%B7%E7%A9%86%E9%87%8C%E5%8B%92",
+    "url": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E5%9F%83%E5%B0%94%C2%B7%E7%A9%86%E9%87%8C%E5%8B%92"
+  },
+  {
+    "text": "休伊·牛頓",
+    "href": "/wiki/%E4%BC%91%E4%BC%8A%C2%B7%E7%89%9B%E9%A0%93",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BC%91%E4%BC%8A%C2%B7%E7%89%9B%E9%A0%93"
+  },
+  {
+    "text": "普拉昌达",
+    "href": "/wiki/%E6%99%AE%E4%BB%80%E5%B8%95%C2%B7%E5%8D%A1%E8%BF%88%E5%8B%92%C2%B7%E8%BE%BE%E5%93%88%E5%B0%94",
+    "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E4%BB%80%E5%B8%95%C2%B7%E5%8D%A1%E8%BF%88%E5%8B%92%C2%B7%E8%BE%BE%E5%93%88%E5%B0%94"
+  },
+  {
+    "text": "莫汉·拜迪亚",
+    "href": "/wiki/%E8%8E%AB%E6%B1%89%C2%B7%E6%8B%9C%E8%BF%AA%E4%BA%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%B1%89%C2%B7%E6%8B%9C%E8%BF%AA%E4%BA%9A"
+  },
+  {
+    "text": "何塞·马里亚·西松",
+    "href": "/wiki/%E4%BD%95%E5%A1%9E%C2%B7%E9%A9%AC%E9%87%8C%E4%BA%9A%C2%B7%E8%A5%BF%E6%9D%BE",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BD%95%E5%A1%9E%C2%B7%E9%A9%AC%E9%87%8C%E4%BA%9A%C2%B7%E8%A5%BF%E6%9D%BE"
+  },
+  {
+    "text": "鲍勃·阿瓦基安",
+    "href": "/wiki/%E9%B2%8D%E5%8B%83%C2%B7%E9%98%BF%E7%93%A6%E5%9F%BA%E5%AE%89",
+    "url": "https://zh.wikipedia.org/wiki/%E9%B2%8D%E5%8B%83%C2%B7%E9%98%BF%E7%93%A6%E5%9F%BA%E5%AE%89"
+  },
+  {
+    "text": "夏尔·贝特兰",
+    "href": "/wiki/%E5%A4%8F%E5%B0%94%C2%B7%E8%B4%9D%E7%89%B9%E5%85%B0",
+    "url": "https://zh.wikipedia.org/wiki/%E5%A4%8F%E5%B0%94%C2%B7%E8%B4%9D%E7%89%B9%E5%85%B0"
+  },
+  {
+    "text": "泰德·希尔",
+    "href": "/wiki/%E6%B3%B0%E5%BE%B7%C2%B7%E5%B8%8C%E5%B0%94_(%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E8%80%85)",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%BE%B7%C2%B7%E5%B8%8C%E5%B0%94_(%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E8%80%85)"
+  },
+  {
+    "text": "北伐战争",
+    "href": "/wiki/%E5%9C%8B%E6%B0%91%E9%9D%A9%E5%91%BD%E8%BB%8D%E5%8C%97%E4%BC%90",
+    "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E9%9D%A9%E5%91%BD%E8%BB%8D%E5%8C%97%E4%BC%90"
+  },
+  {
+    "text": "第一次国共内战",
+    "href": "/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98",
+    "url": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98"
+  },
+  {
+    "text": "中国抗日战争",
+    "href": "/wiki/%E4%B8%AD%E5%9B%BD%E6%8A%97%E6%97%A5%E6%88%98%E4%BA%89",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%8A%97%E6%97%A5%E6%88%98%E4%BA%89"
+  },
+  {
+    "text": "延安整风运动",
+    "href": "/wiki/%E5%BB%B6%E5%AE%89%E6%95%B4%E9%A3%8E%E8%BF%90%E5%8A%A8",
+    "url": "https://zh.wikipedia.org/wiki/%E5%BB%B6%E5%AE%89%E6%95%B4%E9%A3%8E%E8%BF%90%E5%8A%A8"
+  },
+  {
+    "text": "第二次国共内战",
+    "href": "/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98",
+    "url": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98"
+  },
+  {
+    "text": "思想改造運動",
+    "href": "/wiki/%E6%80%9D%E6%83%B3%E6%94%B9%E9%80%A0%E9%81%8B%E5%8B%95",
+    "url": "https://zh.wikipedia.org/wiki/%E6%80%9D%E6%83%B3%E6%94%B9%E9%80%A0%E9%81%8B%E5%8B%95"
+  },
+  {
+    "text": "反右运动",
+    "href": "/wiki/%E5%8F%8D%E5%8F%B3%E8%BF%90%E5%8A%A8",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8F%8D%E5%8F%B3%E8%BF%90%E5%8A%A8"
+  },
+  {
+    "text": "大跃进",
+    "href": "/wiki/%E5%A4%A7%E8%B7%83%E8%BF%9B",
+    "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%B7%83%E8%BF%9B"
+  },
+  {
+    "text": "中苏论战",
+    "href": "/wiki/%E4%B9%9D%E8%AF%84%E8%8B%8F%E5%85%B1",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B9%9D%E8%AF%84%E8%8B%8F%E5%85%B1"
+  },
+  {
+    "text": "四清运动",
+    "href": "/wiki/%E5%9B%9B%E6%B8%85%E8%BF%90%E5%8A%A8",
+    "url": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E6%B8%85%E8%BF%90%E5%8A%A8"
+  },
+  {
+    "text": "文化大革命",
+    "href": "/wiki/%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD",
+    "url": "https://zh.wikipedia.org/wiki/%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD"
+  },
+  {
+    "text": "阿拉瓜亚游击战",
+    "href": "/wiki/%E9%98%BF%E6%8B%89%E7%93%9C%E4%BA%9A%E6%B8%B8%E5%87%BB%E6%88%98",
+    "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E7%93%9C%E4%BA%9A%E6%B8%B8%E5%87%BB%E6%88%98"
+  },
+  {
+    "text": "秘鲁内部冲突",
+    "href": "/wiki/%E7%A7%98%E9%B2%81%E5%86%85%E9%83%A8%E5%86%B2%E7%AA%81",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A7%98%E9%B2%81%E5%86%85%E9%83%A8%E5%86%B2%E7%AA%81"
+  },
+  {
+    "text": "尼泊尔内战",
+    "href": "/wiki/%E5%B0%BC%E6%B3%8A%E5%B0%94%E5%86%85%E6%88%98",
+    "url": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%B3%8A%E5%B0%94%E5%86%85%E6%88%98"
+  },
+  {
+    "text": "印度毛派叛乱",
+    "href": "/wiki/%E7%B4%8D%E8%96%A9%E7%88%BE%E6%AF%9B%E6%B4%BE%E5%8F%9B%E4%BA%82",
+    "url": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E8%96%A9%E7%88%BE%E6%AF%9B%E6%B4%BE%E5%8F%9B%E4%BA%82"
+  },
+  {
+    "text": "孟加拉国毛主义叛乱",
+    "href": "/wiki/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD%E6%AF%9B%E4%B8%BB%E4%B9%89%E5%8F%9B%E4%B9%B1",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD%E6%AF%9B%E4%B8%BB%E4%B9%89%E5%8F%9B%E4%B9%B1"
+  },
+  {
+    "text": "菲律宾共产主义叛乱",
+    "href": "/wiki/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E5%8F%9B%E4%B9%B1",
+    "url": "https://zh.wikipedia.org/wiki/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E5%8F%9B%E4%B9%B1"
+  },
+  {
+    "text": "马来亚共产党叛乱",
+    "href": "/wiki/%E9%A9%AC%E6%9D%A5%E4%BA%9A%E5%85%B1%E4%BA%A7%E5%85%9A%E5%8F%9B%E4%B9%B1_(1968%E5%B9%B4%E2%80%941989%E5%B9%B4)",
+    "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%9D%A5%E4%BA%9A%E5%85%B1%E4%BA%A7%E5%85%9A%E5%8F%9B%E4%B9%B1_(1968%E5%B9%B4%E2%80%941989%E5%B9%B4)"
+  },
+  {
+    "text": "缅甸共产主义叛乱",
+    "href": "/wiki/%E7%BC%85%E7%94%B8%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E5%8F%9B%E4%B9%B1",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BC%85%E7%94%B8%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E5%8F%9B%E4%B9%B1"
+  },
+  {
+    "text": "泰国共产主义叛乱",
+    "href": "/wiki/%E6%B3%B0%E5%9B%BD%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E5%8F%9B%E4%B9%B1",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%9B%BD%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E5%8F%9B%E4%B9%B1"
+  },
+  {
+    "text": "砂拉越共产主义叛乱",
+    "href": "/wiki/%E7%A0%82%E6%8B%89%E8%B6%8A%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E5%8F%9B%E4%B9%B1",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A0%82%E6%8B%89%E8%B6%8A%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E5%8F%9B%E4%B9%B1"
+  },
+  {
+    "text": "土耳其毛主义叛乱",
+    "href": "/wiki/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%AF%9B%E4%B8%BB%E4%B9%89%E5%8F%9B%E4%B9%B1",
+    "url": "https://zh.wikipedia.org/wiki/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%AF%9B%E4%B8%BB%E4%B9%89%E5%8F%9B%E4%B9%B1"
+  },
+  {
+    "text": "阿莫勒起义",
+    "href": "/wiki/1982%E5%B9%B4%E9%98%BF%E8%8E%AB%E5%8B%92%E8%B5%B7%E4%B9%89",
+    "url": "https://zh.wikipedia.org/wiki/1982%E5%B9%B4%E9%98%BF%E8%8E%AB%E5%8B%92%E8%B5%B7%E4%B9%89"
+  },
+  {
+    "text": "中国共产党",
+    "href": "/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A"
+  },
+  {
+    "text": "巴西共产党",
+    "href": "/wiki/%E5%B7%B4%E8%A5%BF%E5%85%B1%E4%BA%A7%E5%85%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%A5%BF%E5%85%B1%E4%BA%A7%E5%85%9A"
+  },
+  {
+    "text": "緬甸共產黨",
+    "href": "/wiki/%E7%B7%AC%E7%94%B8%E5%85%B1%E7%94%A2%E9%BB%A8",
+    "url": "https://zh.wikipedia.org/wiki/%E7%B7%AC%E7%94%B8%E5%85%B1%E7%94%A2%E9%BB%A8"
+  },
+  {
+    "text": "泰国共产党",
+    "href": "/wiki/%E6%B3%B0%E5%9C%8B%E5%85%B1%E7%94%A2%E9%BB%A8",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%9C%8B%E5%85%B1%E7%94%A2%E9%BB%A8"
+  },
+  {
+    "text": "马来亚共产党",
+    "href": "/wiki/%E9%A9%AC%E6%9D%A5%E4%BA%9A%E5%85%B1%E4%BA%A7%E5%85%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%9D%A5%E4%BA%9A%E5%85%B1%E4%BA%A7%E5%85%9A"
+  },
+  {
+    "text": "印度共产党（毛主义）",
+    "href": "/wiki/%E5%8D%B0%E5%BA%A6%E5%85%B1%E4%BA%A7%E5%85%9A%EF%BC%88%E6%AF%9B%E4%B8%BB%E4%B9%89%EF%BC%89",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E5%85%B1%E4%BA%A7%E5%85%9A%EF%BC%88%E6%AF%9B%E4%B8%BB%E4%B9%89%EF%BC%89"
+  },
+  {
+    "text": "菲律宾共产党",
+    "href": "/wiki/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%85%B1%E4%BA%A7%E5%85%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%85%B1%E4%BA%A7%E5%85%9A"
+  },
+  {
+    "text": "土耳其共产党/马列",
+    "href": "/wiki/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%85%B1%E4%BA%A7%E5%85%9A/%E9%A9%AC%E5%88%97",
+    "url": "https://zh.wikipedia.org/wiki/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%85%B1%E4%BA%A7%E5%85%9A/%E9%A9%AC%E5%88%97"
+  },
+  {
+    "text": "伊朗共产党（马列毛）",
+    "href": "/wiki/%E4%BC%8A%E6%9C%97%E5%85%B1%E4%BA%A7%E5%85%9A%EF%BC%88%E9%A9%AC%E5%88%97%E6%AF%9B%EF%BC%89",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%9C%97%E5%85%B1%E4%BA%A7%E5%85%9A%EF%BC%88%E9%A9%AC%E5%88%97%E6%AF%9B%EF%BC%89"
+  },
+  {
+    "text": "秘鲁共产党 (光辉道路)",
+    "href": "/wiki/%E7%A7%98%E9%B2%81%E5%85%B1%E4%BA%A7%E5%85%9A_(%E5%85%89%E8%BE%89%E9%81%93%E8%B7%AF)",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A7%98%E9%B2%81%E5%85%B1%E4%BA%A7%E5%85%9A_(%E5%85%89%E8%BE%89%E9%81%93%E8%B7%AF)"
+  },
+  {
+    "text": "尼泊尔共产党（毛主义）",
+    "href": "/wiki/%E5%B0%BC%E6%B3%8A%E5%B0%94%E5%85%B1%E4%BA%A7%E5%85%9A%EF%BC%88%E6%AF%9B%E4%B8%BB%E4%B9%89%EF%BC%89",
+    "url": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%B3%8A%E5%B0%94%E5%85%B1%E4%BA%A7%E5%85%9A%EF%BC%88%E6%AF%9B%E4%B8%BB%E4%B9%89%EF%BC%89"
+  },
+  {
+    "text": "美国革命共产党",
+    "href": "/wiki/%E7%BE%8E%E5%9B%BD%E9%9D%A9%E5%91%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E9%9D%A9%E5%91%BD%E5%85%B1%E4%BA%A7%E5%85%9A"
+  },
+  {
+    "text": "东孟加拉无产阶级党",
+    "href": "/wiki/%E4%B8%9C%E5%AD%9F%E5%8A%A0%E6%8B%89%E6%97%A0%E4%BA%A7%E9%98%B6%E7%BA%A7%E5%85%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%AD%9F%E5%8A%A0%E6%8B%89%E6%97%A0%E4%BA%A7%E9%98%B6%E7%BA%A7%E5%85%9A"
+  },
+  {
+    "text": "北加里曼丹共产党",
+    "href": "/wiki/%E5%8C%97%E5%8A%A0%E9%87%8C%E6%9B%BC%E4%B8%B9%E5%85%B1%E4%BA%A7%E5%85%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E5%8A%A0%E9%87%8C%E6%9B%BC%E4%B8%B9%E5%85%B1%E4%BA%A7%E5%85%9A"
+  },
+  {
+    "text": "革命国际主义运动",
+    "href": "/wiki/%E9%9D%A9%E5%91%BD%E5%9B%BD%E9%99%85%E4%B8%BB%E4%B9%89%E8%BF%90%E5%8A%A8",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9D%A9%E5%91%BD%E5%9B%BD%E9%99%85%E4%B8%BB%E4%B9%89%E8%BF%90%E5%8A%A8"
+  },
+  {
+    "text": "马列主义政党和组织国际会议",
+    "href": "/wiki/%E9%A9%AC%E5%88%97%E4%B8%BB%E4%B9%89%E6%94%BF%E5%85%9A%E5%92%8C%E7%BB%84%E7%BB%87%E5%9B%BD%E9%99%85%E4%BC%9A%E8%AE%AE_(%E5%9B%BD%E9%99%85%E9%80%9A%E8%AE%AF)",
+    "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%88%97%E4%B8%BB%E4%B9%89%E6%94%BF%E5%85%9A%E5%92%8C%E7%BB%84%E7%BB%87%E5%9B%BD%E9%99%85%E4%BC%9A%E8%AE%AE_(%E5%9B%BD%E9%99%85%E9%80%9A%E8%AE%AF)"
+  },
+  {
+    "text": "南亚毛主义政党和组织协调委员会",
+    "href": "/wiki/%E5%8D%97%E4%BA%9A%E6%AF%9B%E4%B8%BB%E4%B9%89%E6%94%BF%E5%85%9A%E5%92%8C%E7%BB%84%E7%BB%87%E5%8D%8F%E8%B0%83%E5%A7%94%E5%91%98%E4%BC%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%9A%E6%AF%9B%E4%B8%BB%E4%B9%89%E6%94%BF%E5%85%9A%E5%92%8C%E7%BB%84%E7%BB%87%E5%8D%8F%E8%B0%83%E5%A7%94%E5%91%98%E4%BC%9A"
+  },
+  {
+    "text": "国际共产主义者同盟",
+    "href": "/wiki/%E5%9B%BD%E9%99%85%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E8%80%85%E5%90%8C%E7%9B%9F",
+    "url": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E8%80%85%E5%90%8C%E7%9B%9F"
+  },
+  {
+    "text": "共产主义",
+    "href": "/wiki/%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89",
+    "url": "https://zh.wikipedia.org/wiki/%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89"
+  },
+  {
+    "text": "马克思主义",
+    "href": "/wiki/%E9%A9%AC%E5%85%8B%E6%80%9D%E4%B8%BB%E4%B9%89",
+    "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%E6%80%9D%E4%B8%BB%E4%B9%89"
+  },
+  {
+    "text": "列宁主义",
+    "href": "/wiki/%E5%88%97%E5%AE%81%E4%B8%BB%E4%B9%89",
+    "url": "https://zh.wikipedia.org/wiki/%E5%88%97%E5%AE%81%E4%B8%BB%E4%B9%89"
+  },
+  {
+    "text": "马克思列宁主义",
+    "href": "/wiki/%E9%A9%AC%E5%85%8B%E6%80%9D%E5%88%97%E5%AE%81%E4%B8%BB%E4%B9%89",
+    "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%E6%80%9D%E5%88%97%E5%AE%81%E4%B8%BB%E4%B9%89"
+  },
+  {
+    "text": "马克思列宁毛主义",
+    "href": "/wiki/%E9%A9%AC%E5%85%8B%E6%80%9D%E5%88%97%E5%AE%81%E6%AF%9B%E4%B8%BB%E4%B9%89",
+    "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%E6%80%9D%E5%88%97%E5%AE%81%E6%AF%9B%E4%B8%BB%E4%B9%89"
+  },
+  {
+    "text": "反修正主义",
+    "href": "/wiki/%E5%8F%8D%E4%BF%AE%E6%AD%A3%E4%B8%BB%E4%B9%89",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8F%8D%E4%BF%AE%E6%AD%A3%E4%B8%BB%E4%B9%89"
+  },
+  {
+    "text": "社会帝国主义",
+    "href": "/wiki/%E7%A4%BE%E4%BC%9A%E5%B8%9D%E5%9B%BD%E4%B8%BB%E4%B9%89",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E5%B8%9D%E5%9B%BD%E4%B8%BB%E4%B9%89"
+  },
+  {
+    "text": "普拉昌达道路",
+    "href": "/wiki/%E6%99%AE%E6%8B%89%E6%98%8C%E8%BE%BE%E9%81%93%E8%B7%AF",
+    "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%8B%89%E6%98%8C%E8%BE%BE%E9%81%93%E8%B7%AF"
+  },
+  {
+    "text": "新综合",
+    "href": "/wiki/%E6%96%B0%E7%BB%BC%E5%90%88",
+    "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%BB%BC%E5%90%88"
+  },
+  {
+    "text": "贡萨罗思想",
+    "href": "/wiki/%E8%B4%A1%E8%90%A8%E7%BD%97%E6%80%9D%E6%83%B3",
+    "url": "https://zh.wikipedia.org/wiki/%E8%B4%A1%E8%90%A8%E7%BD%97%E6%80%9D%E6%83%B3"
+  },
+  {
+    "text": "红色高棉",
+    "href": "/wiki/%E7%BA%A2%E8%89%B2%E9%AB%98%E6%A3%89",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E8%89%B2%E9%AB%98%E6%A3%89"
+  },
+  {
+    "text": "纳萨尔派",
+    "href": "/wiki/%E7%BA%B3%E8%90%A8%E5%B0%94%E6%B4%BE",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E8%90%A8%E5%B0%94%E6%B4%BE"
+  },
+  {
+    "text": "黑豹党",
+    "href": "/wiki/%E9%BB%91%E8%B1%B9%E5%85%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%B1%B9%E5%85%9A"
+  },
+  {
+    "text": "新非洲黑豹党",
+    "href": "/wiki/%E6%96%B0%E9%9D%9E%E6%B4%B2%E9%BB%91%E8%B1%B9%E5%85%9A",
+    "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E9%9D%9E%E6%B4%B2%E9%BB%91%E8%B1%B9%E5%85%9A"
+  },
+  {
+    "text": "红卫兵",
+    "href": "/wiki/%E7%BA%A2%E5%8D%AB%E5%85%B5",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E5%8D%AB%E5%85%B5"
+  },
+  {
+    "text": "两个凡是",
+    "href": "/wiki/%E4%B8%A4%E4%B8%AA%E5%87%A1%E6%98%AF",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%A4%E4%B8%AA%E5%87%A1%E6%98%AF"
+  },
+  {
+    "text": "资本主义复辟",
+    "href": "/wiki/%E8%B5%84%E6%9C%AC%E4%B8%BB%E4%B9%89%E5%A4%8D%E8%BE%9F",
+    "url": "https://zh.wikipedia.org/wiki/%E8%B5%84%E6%9C%AC%E4%B8%BB%E4%B9%89%E5%A4%8D%E8%BE%9F"
+  },
+  {
+    "text": "鞍钢宪法",
+    "href": "",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "毛主义者",
+    "href": "/wiki/%E6%AF%9B%E4%B8%BB%E4%B9%89%E8%80%85",
+    "url": "https://zh.wikipedia.org/wiki/%E6%AF%9B%E4%B8%BB%E4%B9%89%E8%80%85"
+  },
+  {
+    "text": "毛主席语录",
+    "href": "/wiki/%E6%AF%9B%E4%B8%BB%E5%B8%AD%E8%AF%AD%E5%BD%95",
+    "url": "https://zh.wikipedia.org/wiki/%E6%AF%9B%E4%B8%BB%E5%B8%AD%E8%AF%AD%E5%BD%95"
+  },
+  {
+    "text": "一分为二",
+    "href": "/wiki/%E4%B8%80%E5%88%86%E4%B8%BA%E4%BA%8C",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%80%E5%88%86%E4%B8%BA%E4%BA%8C"
+  },
+  {
+    "text": "实事求是",
+    "href": "/wiki/%E5%AE%9E%E4%BA%8B%E6%B1%82%E6%98%AF",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AE%9E%E4%BA%8B%E6%B1%82%E6%98%AF"
+  },
+  {
+    "text": "中国主题",
+    "href": "/wiki/Portal:%E4%B8%AD%E5%9B%BD",
+    "url": "https://zh.wikipedia.org/wiki/Portal:%E4%B8%AD%E5%9B%BD"
+  },
+  {
+    "text": "政治主题",
+    "href": "/wiki/Portal:%E6%94%BF%E6%B2%BB",
+    "url": "https://zh.wikipedia.org/wiki/Portal:%E6%94%BF%E6%B2%BB"
+  },
+  {
+    "text": "社会主义主题",
+    "href": "/wiki/Portal:%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89",
+    "url": "https://zh.wikipedia.org/wiki/Portal:%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89"
+  },
+  {
+    "text": "共产主义主题",
+    "href": "/wiki/Portal:%E5%85%B1%E7%94%A2%E4%B8%BB%E7%BE%A9",
+    "url": "https://zh.wikipedia.org/wiki/Portal:%E5%85%B1%E7%94%A2%E4%B8%BB%E7%BE%A9"
+  },
+  {
+    "text": "https://zh.wikipedia.org/w/index.php?title=鞍钢宪法&oldid=95228655",
+    "href": "https://zh.wikipedia.org/w/index.php?title=鞍钢宪法&oldid=95228655",
+    "url": "https://zh.wikipedia.org/w/index.php?title=鞍钢宪法&oldid=95228655"
+  },
+  {
+    "text": "分类",
+    "href": "/wiki/Special:Categories",
+    "url": "https://zh.wikipedia.org/wiki/Special:Categories"
+  },
+  {
+    "text": "毛澤東思想",
+    "href": "/wiki/Category:%E6%AF%9B%E6%BE%A4%E6%9D%B1%E6%80%9D%E6%83%B3",
+    "url": "https://zh.wikipedia.org/wiki/Category:%E6%AF%9B%E6%BE%A4%E6%9D%B1%E6%80%9D%E6%83%B3"
+  },
+  {
+    "text": "中华人民共和国经济史",
+    "href": "/wiki/Category:%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%B2",
+    "url": "https://zh.wikipedia.org/wiki/Category:%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%B2"
+  },
+  {
+    "text": "管理学",
+    "href": "/wiki/Category:%E7%AE%A1%E7%90%86%E5%AD%A6",
+    "url": "https://zh.wikipedia.org/wiki/Category:%E7%AE%A1%E7%90%86%E5%AD%A6"
+  },
+  {
+    "text": "企業管理",
+    "href": "/wiki/Category:%E4%BC%81%E6%A5%AD%E7%AE%A1%E7%90%86",
+    "url": "https://zh.wikipedia.org/wiki/Category:%E4%BC%81%E6%A5%AD%E7%AE%A1%E7%90%86"
+  },
+  {
+    "text": "鞍钢集团",
+    "href": "/wiki/Category:%E9%9E%8D%E9%92%A2%E9%9B%86%E5%9B%A2",
+    "url": "https://zh.wikipedia.org/wiki/Category:%E9%9E%8D%E9%92%A2%E9%9B%86%E5%9B%A2"
+  },
+  {
+    "text": "自2026年11月带有失效链接的条目",
+    "href": "/wiki/Category:%E8%87%AA2026%E5%B9%B411%E6%9C%88%E5%B8%A6%E6%9C%89%E5%A4%B1%E6%95%88%E9%93%BE%E6%8E%A5%E7%9A%84%E6%9D%A1%E7%9B%AE",
+    "url": "https://zh.wikipedia.org/wiki/Category:%E8%87%AA2026%E5%B9%B411%E6%9C%88%E5%B8%A6%E6%9C%89%E5%A4%B1%E6%95%88%E9%93%BE%E6%8E%A5%E7%9A%84%E6%9D%A1%E7%9B%AE"
+  },
+  {
+    "text": "在模板中使用无效日期参数的条目",
+    "href": "/wiki/Category:%E5%9C%A8%E6%A8%A1%E6%9D%BF%E4%B8%AD%E4%BD%BF%E7%94%A8%E6%97%A0%E6%95%88%E6%97%A5%E6%9C%9F%E5%8F%82%E6%95%B0%E7%9A%84%E6%9D%A1%E7%9B%AE",
+    "url": "https://zh.wikipedia.org/wiki/Category:%E5%9C%A8%E6%A8%A1%E6%9D%BF%E4%B8%AD%E4%BD%BF%E7%94%A8%E6%97%A0%E6%95%88%E6%97%A5%E6%9C%9F%E5%8F%82%E6%95%B0%E7%9A%84%E6%9D%A1%E7%9B%AE"
+  },
+  {
+    "text": "知识共享 署名-相同方式共享 4.0协议",
+    "href": "/wiki/Wikipedia:CC_BY-SA_4.0%E5%8D%8F%E8%AE%AE%E6%96%87%E6%9C%AC",
+    "url": "https://zh.wikipedia.org/wiki/Wikipedia:CC_BY-SA_4.0%E5%8D%8F%E8%AE%AE%E6%96%87%E6%9C%AC"
+  },
+  {
+    "text": "使用条款",
+    "href": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use",
+    "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use"
+  },
+  {
+    "text": "维基媒体基金会",
+    "href": "https://wikimediafoundation.org",
+    "url": "https://wikimediafoundation.org"
+  },
+  {
+    "text": "非营利慈善机构",
+    "href": "https://donate.wikimedia.org/wiki/Special:MyLanguage/Tax_deductibility",
+    "url": "https://donate.wikimedia.org/wiki/Special:MyLanguage/Tax_deductibility"
+  },
+  {
+    "text": "隐私政策",
+    "href": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy",
+    "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy"
+  },
+  {
+    "text": "关于维基百科",
+    "href": "/wiki/Wikipedia:%E5%85%B3%E4%BA%8E",
+    "url": "https://zh.wikipedia.org/wiki/Wikipedia:%E5%85%B3%E4%BA%8E"
+  },
+  {
+    "text": "免责声明",
+    "href": "/wiki/Wikipedia:%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E",
+    "url": "https://zh.wikipedia.org/wiki/Wikipedia:%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E"
+  },
+  {
+    "text": "法律与安全事项联系方式",
+    "href": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information",
+    "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information"
+  },
+  {
+    "text": "行为准则",
+    "href": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct",
+    "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct"
+  },
+  {
+    "text": "开发者",
+    "href": "https://developer.wikimedia.org",
+    "url": "https://developer.wikimedia.org"
+  },
+  {
+    "text": "统计",
+    "href": "https://stats.wikimedia.org/#/zh.wikipedia.org",
+    "url": "https://stats.wikimedia.org/#/zh.wikipedia.org"
+  },
+  {
+    "text": "Cookie声明",
+    "href": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement",
+    "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement"
+  },
+  {
+    "text": "移动版视图",
+    "href": "//zh.wikipedia.org/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&mobileaction=toggle_view_mobile",
+    "url": "https://zh.wikipedia.org/w/index.php?title=%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95&mobileaction=toggle_view_mobile"
+  },
+  {
+    "text": "",
+    "href": "https://www.wikimedia.org/",
+    "url": "https://www.wikimedia.org/"
+  },
+  {
+    "text": "",
+    "href": "https://www.mediawiki.org/",
+    "url": "https://www.mediawiki.org/"
+  },
+  {
+    "text": "",
+    "href": "#",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "",
+    "href": "#",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "",
+    "href": "#",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "",
+    "href": "#",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "",
+    "href": "#",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "",
+    "href": "#",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "",
+    "href": "#",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  },
+  {
+    "text": "添加话题",
+    "href": "#",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95"
+  }
+]
