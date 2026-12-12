@@ -59,4 +59,5 @@
 
 - 备份与回滚：`01-方法论与实做档案/snapshots/` 下四份日期快照各带 `SHA256SUMS` 与 `RESTORE_MAP.json`；回滚逐文件恢复，不整目录覆盖。
 - 自检：仓库根目录运行 `bash check.sh`（只读，不自动修复）。
-- 上传 GitHub：本库无历史版本库，按 `整理说明.md` 的步骤初始化并推送；`.gitignore` 已排除 `.secrets`、临时文件与 Python 缓存。
+- 公开仓库：<https://github.com/cjsjsuz/marxism-system>（2026-12-13 推送）。整包下载：<https://github.com/cjsjsuz/marxism-system/archive/refs/heads/main.zip>
+- `.gitignore` 已排除 `.secrets`、临时文件与 Python 缓存；`INDEX.md` 用 `python3 tools/make_index.py` 再生。
